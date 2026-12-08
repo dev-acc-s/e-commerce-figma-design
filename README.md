@@ -37,30 +37,44 @@ Defined in the Figma variable collection `colors`.
     <tr>
         <td>BG-Primary</td>
         <td>Primary background</td>
+        <td>    <div style="border:solid 1px dark-gray;width:30px;height:30px;background-color: #050505;border-radius: 10px;"></div>
+        </td>
     </tr>
     <tr>
         <td>BG-Secondry</td>
         <td>Secondary background</td>
+        <td>    <div style="border:solid 1px dark-gray;width:30px;height:30px;background-color: #181818;border-radius: 10px;"></div>
+        </td>
     </tr>
     <tr>
         <td>Gold-Primary</td>
         <td>Primary gold accent</td>
+        <td>    <div style="border:solid 1px dark-gray;width:30px;height:30px;background-color: #cf8b44;border-radius: 10px;"></div>
+        </td>
     </tr>
     <tr>
         <td>Gold-Secondry`/td>
         <td>Secondary gold accent</td>
+        <td>    <div style="border:solid 1px dark-gray;width:30px;height:30px;background-color: #b87d3f;border-radius: 10px;"></div>
+        </td>
     </tr>
     <tr>
         <td>White</td>
         <td>White</td>
+        <td>    <div style="border:solid 1px dark-gray;width:30px;height:30px;background-color: #e6e6e6;border-radius: 10px;"></div>
+        </td>
     </tr>
     <tr>
         <td>Gray-Primary</td>
         <td>Primary gray</td>
+        <td>    <div style="border:solid 1px dark-gray;width:30px;height:30px;background-color: #8d8d8d;border-radius: 10px;"></div>
+        </td>
     </tr>
     <tr>
         <td>Gray-Secondry/td>
         <td>Secondary gray</td>
+        <td>    <div style="border:solid 1px dark-gray;width:30px;height:30px;background-color: #798a9d;border-radius: 10px;"></div>
+        </td>
     </tr>
 
 </table>
