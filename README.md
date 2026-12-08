@@ -36,10 +36,10 @@ Defined in the Figma variable collection `colors`.
 </tr>
     <tr>
         <td>BG-Primary</td>
-        <td>Primary background/td>
+        <td>Primary background</td>
     </tr>
     <tr>
-        <td>BG-Secondry/td>
+        <td>BG-Secondry</td>
         <td>Secondary background</td>
     </tr>
     <tr>
