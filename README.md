@@ -47,7 +47,7 @@ Defined in the Figma variable collection `colors`.
         <td>Primary gold accent</td>
     </tr>
     <tr>
-        <td>Gold-Secondry`/td>
+        <td>Gold-Secondry</td>
         <td>Secondary gold accent</td>
     </tr>
     <tr>
