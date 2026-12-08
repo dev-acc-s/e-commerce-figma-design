@@ -28,20 +28,12 @@ It is a luxury watch e-commerce design focused on delivering an elegant shopping
 
 Defined in the Figma variable collection `colors`.
 
-Variable | Purpose 
-| `BG-Primary` | Primary background |
-| `BG-Secondry` | Secondary background |
-| `Gold-Primary` | Primary gold accent |
-| `Gold-Secondry` | Secondary gold accent |
-| `White` | White |
-| `Gray-Primary` | Primary gray |
-| `Gray-Secondry` | Secondary gray |
 
 <table>
-<th>
-    <td>Variable</td>
-    <td>Purpose</td>
-</th>
+<tr>
+    <th>Variable</th>
+    <th>Purpose</th>
+</tr>
     <tr>
         <td>BG-Primary</td>
         <td>Primary background/td>
