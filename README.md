@@ -37,6 +37,42 @@ Variable | Purpose
 | `Gray-Primary` | Primary gray |
 | `Gray-Secondry` | Secondary gray |
 
+<table>
+<th>
+    <td>Variable</td>
+    <td>Purpose</td>
+</th>
+    <tr>
+        <td>BG-Primary</td>
+        <td>Primary background/td>
+    </tr>
+    <tr>
+        <td>BG-Secondry/td>
+        <td>Secondary background</td>
+    </tr>
+    <tr>
+        <td>Gold-Primary</td>
+        <td>Primary gold accent</td>
+    </tr>
+    <tr>
+        <td>Gold-Secondry`/td>
+        <td>Secondary gold accent</td>
+    </tr>
+    <tr>
+        <td>White</td>
+        <td>White</td>
+    </tr>
+    <tr>
+        <td>Gray-Primary</td>
+        <td>Primary gray</td>
+    </tr>
+    <tr>
+        <td>Gray-Secondry/td>
+        <td>Secondary gray</td>
+    </tr>
+
+</table>
+
 ### Typography
 
 | Font Family | Weight |
